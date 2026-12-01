@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Subagent direct questions">
+  <path d="M16 4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4h-2.5l-4 3.5V20H16a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#38bdf8"/>
+  <path d="M7 17h11a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4h-5.5L8 34.5V31H7a4 4 0 0 1-4-4v-6a4 4 0 0 1 4-4z" fill="#64748b"/>
+  <circle cx="8.5" cy="24" r="1.6" fill="#f8fafc"/>
+  <circle cx="13.5" cy="24" r="1.6" fill="#f8fafc"/>
+  <circle cx="18.5" cy="24" r="1.6" fill="#f8fafc"/>
+</svg>

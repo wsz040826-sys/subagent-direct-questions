@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "子 agent 直接提问",
+    "description": "让子 agent 的 ask_user_question 直接弹到主会话：请求改挂到顶层会话，题干标出是哪个子 agent 在问，答案仍返回给子 agent 的那次调用。"
+  }
+}

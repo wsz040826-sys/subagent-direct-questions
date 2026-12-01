@@ -1,0 +1,51 @@
+{
+  "name": "dsh-subagent-direct-questions",
+  "version": "0.1.0",
+  "description": "让子 agent 的 ask_user_question 直接弹到主会话：把委托身份的提问改挂到顶层 agent 并在题干标注来源",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "subagent",
+    "ask-user-question"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wsz040826-sys/subagent-direct-questions.git"
+  },
+  "homepage": "https://github.com/wsz040826-sys/subagent-direct-questions#readme",
+  "bugs": {
+    "url": "https://github.com/wsz040826-sys/subagent-direct-questions/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent direct questions",
+    "description": "Lets a delegated subagent ask you directly: its ask_user_question request is re-attached to the root conversation, and the question text is tagged with the subagent's name."
+  }
+}

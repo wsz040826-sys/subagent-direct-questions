@@ -1,0 +1,7 @@
+# 一行 Host 插件；enabled 为总开关，缺省开启。
+# 关掉它会退回原生行为：子 agent 调 ask_user_question 仍报 DELEGATED_CALLER。
+- insert:
+    - id: subagent-direct-questions
+      name: dsh-subagent-direct-questions
+      config:
+        enabled: true
